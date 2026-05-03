@@ -27,4 +27,4 @@ Boost your productivity with the integrated Pomodoro timer
 Custom countdown for your long-term tasks and deadlines
 
 ---
-Built with ❤️ by jayshreedwivedi306
+Built with ❤️ by Jayshree Dwivedi
